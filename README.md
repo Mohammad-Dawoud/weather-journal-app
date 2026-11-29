@@ -2,6 +2,10 @@
 
 A local JavaScript and Express weather journal from Udacity's Front End Web Developer Nanodegree. The recovered app restores the submitted interface, adds responsive and keyboard-focus corrections, and keeps one sample note and its weather per browser session. It uses offline weather fixtures by default and supports opt-in OpenWeather lookups. [Source, font and provider notices](NOTICE.md)
 
+## Academic archive
+
+The original Udacity submission passed on 2024-12-26, attempt 1, with 13/13 historical rubric criteria met. This repository preserves the academic project and its later local recovery as portfolio evidence. The checks recorded below describe that earlier local scope. The repository is an archive of that work, with no ongoing maintenance or public deployment. The existing OpenWeather logo is used for provider attribution. Independent permission for redistribution of the logo through Git history remains unverified.
+
 ## Run the local demo
 
 Use Git, Node.js 24.22.3 and npm 11.19.1. In PowerShell, clone the repository and install from the lockfile with lifecycle scripts disabled. The temporary config files keep the install separate from personal npm configuration. On a shell without the Windows command wrapper, use `npm` in place of `npm.cmd`.
